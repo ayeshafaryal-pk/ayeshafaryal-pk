@@ -1,5 +1,3 @@
-<!-- Upload your cropped pixel-art header to assets/pixel-banner.png -->
-
 <div align="center">
 <p align="center">
   <img
